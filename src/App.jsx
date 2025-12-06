@@ -1,5 +1,5 @@
-import ExcerciseList from "./ExcerciseList";
-
+import WebcamFeed from "./WebcamFeed";
+import VideoPose from "./Videopose";
 function App() {
   const excercises =[
     {name :"Push Ups",sets:3,reps:12},
@@ -10,7 +10,8 @@ function App() {
   return (
     <div>
       <h1>My Workout App</h1>
-     <ExcerciseList excercises={excercises}/>
+    <WebcamFeed/>
+     <VideoPose/>
     </div>
        
   );
